@@ -13,7 +13,7 @@ lighter_background = "#141416"
 
 foreground = "#f4f1ec"
 dark_foreground = "#9a9692"
-light_foreground = "#e4e0da"
+light_foreground = "#f8f6f2"
 bright_foreground = "#fbfbfb"
 
 hyprland_active_border = "rgba(ff3340ee) rgba(d4b56ecc) 45deg"

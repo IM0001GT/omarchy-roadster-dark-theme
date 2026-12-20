@@ -4,7 +4,7 @@ The same Roadster, after dark. Near-black panels taken from the studio void, Ano
 
 ![Roadster Dark](preview.png)
 
-Not affiliated with Tesla or SpaceX. The photographs stay Tesla's. See [NOTICE](NOTICE).
+Not affiliated with Tesla or SpaceX. The photographs and footage stay Tesla's. See [NOTICE](NOTICE).
 
 ## Install
 
@@ -21,6 +21,14 @@ omarchy theme install https://github.com/IM0001GT/omarchy-roadster-dark-theme.gi
 ```
 
 The theme shows up as **roadster-dark**. Cycle wallpapers with `omarchy theme bg next`.
+
+## Animated Intros
+
+Includes companion background intro sequences in `backgrounds/intros/` that play automatically at login, on theme switch, and when switching wallpapers, landing seamlessly on the matching still:
+
+- `01-night-taillight.mp4` — crimson taillight ignition & Milky Way reveal into `01-night-taillight.jpg`
+- `02-kickflip-lineup.mp4` — slow-motion 4K kickflip over the Tesla lineup blending seamlessly into the official press photo `02-kickflip-lineup.jpg`
+- `03-kickflip-ramp.mp4` — slow-motion 4K ramp-angle kickflip blending seamlessly into `03-kickflip-ramp.jpg`
 
 ## Palette
 
@@ -46,19 +54,18 @@ Every text color below clears WCAG AA on `#070708`.
 | Magenta | `#c47a90` | Red light on white paint |
 | Brown | `#a18462` | Bronze spokes |
 
-Window borders run taillight red into gold. Icons are `Yaru-red`. Keyboard glow is the taillight.
+Window borders run taillight red into gold. Keyboard glow is the taillight.
 
 ## Wallpapers
 
-Thirty-five of the darker photographs from the Roadster set. Daylight desert frames and the bright white close-ups stay in the original theme. `01-night-taillight.jpg` is first.
+Forty-one full-resolution 4K dark landscape wallpapers (`3840px` wide) sourced directly from Tesla's official Roadster press gallery and 4K reveal footage. Daylight desert frames and bright white close-ups stay in the original Roadster theme.
 
-Night and studio shots come first, then orbit and flight, then the dark cockpit and hardware frames.
+Night, 4K kickflip/ramp stunts, and studio void shots come first, followed by dark cockpit and hardware frames.
 
 Sources:
 
+- [Tesla Official Roadster Press Gallery](https://digitalassets.tesla.com/tesla-contents/raw/upload/tesla-gallery-roadster.zip)
+- [Tesla — Roadster Event (4K)](https://www.youtube.com/watch?v=qt5p-_tE8d0)
+- [Tesla — The Kickflip | Roadster](https://www.youtube.com/watch?v=r5vsHHPVhJg)
+- [Tesla — Roadster | The Last Best Driver's Car](https://www.youtube.com/watch?v=cvKIR-c1SsU)
 - [Tesla](https://x.com/Tesla/status/2110907035571401174) and [Out of this world](https://x.com/Tesla/status/2110965323054866905)
-- [Sawyer Merritt](https://x.com/SawyerMerritt/status/2110912077816848877)
-- [The Tesla Newswire](https://x.com/TeslaNewswire/status/2110959644982325319)
-- [Chansoo](https://x.com/Chansoo/status/2110924789426831613)
-- [Dirty Tesla](https://x.com/DirtyTesLa/status/2110927245241909568)
-- [non aesthetic things](https://x.com/PicturesFoIder/status/2110962571474055302)
